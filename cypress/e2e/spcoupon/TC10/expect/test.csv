@@ -1,0 +1,4 @@
+label,type,selector
+Your Username,input,"[name=""username""]"
+Your Password,input,"[name=""password""]"
+Sign in,button,.btn
